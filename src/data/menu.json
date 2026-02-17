@@ -1,0 +1,134 @@
+{
+  "categories": [
+    {
+      "id": "alfaham-grill",
+      "name": "Alfaham Grill",
+      "description": "Middle Eastern grilled chicken dish from the Arabian Peninsula.",
+      "items": [
+        {
+          "name": "Alfaham",
+          "description": "Traditional charcoal grilled chicken.",
+          "flavours": ["Classic", "Cheesy"]
+        },
+        {
+          "name": "Honey Chilli Alfaham",
+          "description": "Grilled chicken with a sweet and spicy honey chilli glaze."
+        },
+        {
+          "name": "Mexican Alfaham",
+          "description": "Spicy Mexican style grilled chicken."
+        },
+        {
+          "name": "Peri Peri Alfaham",
+          "description": "Spicy Peri Peri marinated grilled chicken."
+        },
+        {
+          "name": "Barbeque Alfaham",
+          "description": "Smoky barbeque flavored grilled chicken."
+        },
+        {
+          "name": "Honey Alfaham",
+          "description": "Sweet honey glazed grilled chicken."
+        },
+        {
+          "name": "Pepper Butter Alfaham",
+          "description": "Rich peppery butter grilled chicken."
+        },
+        {
+          "name": "Honey Pepper Alfaham",
+          "description": "Sweet and peppery grilled chicken."
+        },
+        {
+          "name": "Alfaham Mandi",
+          "description": "Alfaham chicken served with aromatic Mandi rice."
+        },
+        {
+          "name": "Alfaham Zurbian",
+          "description": "Alfaham chicken served with flavorful Zurbian rice."
+        }
+      ]
+    },
+    {
+      "id": "rice-bread",
+      "name": "Rice and Bread",
+      "items": [
+        {
+          "name": "Ghee Rice",
+          "description": "Aromatic rice cooked with clarified butter and spices."
+        },
+        {
+          "name": "Biryani Rice",
+          "description": "Flavorful rice cooked with biryani spices."
+        },
+        {
+          "name": "Kerala Parotta",
+          "description": "Layered flatbread, a Kerala specialty."
+        },
+        {
+          "name": "Mandi Rice",
+          "description": "Smoky aromatic rice."
+        },
+        {
+          "name": "Zurbian Rice",
+          "description": "Richly spiced rice."
+        }
+      ]
+    },
+    {
+      "id": "rice-spice",
+      "name": "Rice and Spice",
+      "items": [
+        {
+          "name": "Ghee Rice Roast",
+          "description": "Aromatic ghee rice with spicy gravy chicken roast."
+        },
+        {
+          "name": "Kerala Biryani",
+          "description": "Authentic Kerala biryani made from cumin rice and flavorful gravy chicken."
+        },
+        {
+          "name": "Chicken Mandi",
+          "description": "Tender chicken served over aromatic basmati rice with a smoky flavor."
+        },
+        {
+          "name": "Zurbian Biryani",
+          "description": "Slow-cooked chicken with yogurt, potatoes, and caramelized onions."
+        }
+      ]
+    },
+    {
+      "id": "gravy-fried",
+      "name": "Gravy and Fried",
+      "items": [
+        {
+          "name": "Egg Omelette",
+          "description": "Classic egg omelette."
+        },
+        {
+          "name": "Paneer Chilli",
+          "description": "Spicy cottage cheese cubes tossed in chilli sauce."
+        },
+        {
+          "name": "Kothu Parotta",
+          "description": "Minced parotta stir-fried with meat, egg, and spices."
+        },
+        {
+          "name": "Chicken Chilli",
+          "description": "Spicy chicken chunks tossed in chilli sauce."
+        },
+        {
+          "name": "Chicken Curry",
+          "description": "Traditional chicken curry."
+        },
+        {
+          "name": "Chicken 65",
+          "description": "Spicy, deep-fried chicken dish."
+        },
+        {
+          "name": "Chicken Roast",
+          "description": "Dry roasted chicken with spices."
+        }
+      ]
+    }
+  ]
+}
