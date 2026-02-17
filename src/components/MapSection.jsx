@@ -25,7 +25,7 @@ const MapSection = () => {
           Near Ashiana PG, Law Gate,<br/>LPU, Punjab
         </p>
         <a 
-          href="https://maps.app.goo.gl/ECPsKUIDCghUc33kV" 
+          href="https://www.google.com/maps/dir/?api=1&destination=Ila+Restaurant+Cafe+Law+Gate+LPU+Punjab" 
           target="_blank" 
           rel="noopener noreferrer"
           className="inline-block mt-4 text-secondary hover:text-white text-sm uppercase font-bold tracking-wider"
